@@ -1,0 +1,40 @@
+@url=http://localhost:3000
+
+### Obtener todos
+GET {{url}}/rectangulos
+
+### Obtener
+GET {{url}}/rectangulos/1
+
+### Crear
+POST {{url}}/rectangulos
+Content-Type: application/json
+
+{
+  "lado1": 4,
+  "lado2": 6
+}
+
+### actualizar
+PUT {{url}}/rectangulos/1
+Content-Type: application/json
+
+{
+  "lado1": 10,
+  "lado2": 3
+}
+
+### Eliminar
+DELETE {{url}}/rectangulos/1
+
+### Error: lado1 negativo
+POST {{url}}/rectangulos
+Content-Type: application/json
+
+{
+  "lado1": -3,
+  "lado2": 5
+}
+
+### Error: ID inválido
+GET {{url}}/rectangulos/abc

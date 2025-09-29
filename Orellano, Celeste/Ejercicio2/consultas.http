@@ -1,0 +1,17 @@
+### Probar API
+GET http://localhost:3000/
+
+### Obtener todas las tareas
+GET http://localhost:3000/tareas
+
+### Crear nueva tarea
+POST http://localhost:3000/tareas
+Content-Type: application/json
+
+{
+  "titulo": "Estudiar Node.js",
+  "descripcion": "Repasar módulos y express"
+}
+
+### Eliminar tarea por ID
+DELETE http://localhost:3000/tareas/1
